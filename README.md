@@ -4,6 +4,16 @@ Give Claude, ChatGPT, Cursor, VS Code or any MCP client the Aurelix data tools: 
 
 Each tool is pay-per-result and needs no login on the source site. You sign in with your Apify account (OAuth); clients without sign-in send `Authorization: Bearer <YOUR_APIFY_TOKEN>`. Agents without an Apify account can pay per run with Apify's agentic payments (a prepaid, spend-capped token, bought with x402 stablecoin payments).
 
+## Most used tools
+
+The five tools people run most, each also usable on its own (one tool keeps the assistant's list short):
+
+- **[Google Maps Scraper](https://apify.com/aurelix/google-maps-scraper)**: Lead lists from Google Maps for any trade and city: phones, websites, ratings, hours and coordinates; website emails and socials optional, charged only when found. Try: "List dentists in Calgary from Google Maps with phone numbers and websites." Server URL: `https://mcp.apify.com/?tools=aurelix/google-maps-scraper`. [Details](https://aurelix-dko.pages.dev/tools/google-maps-scraper/)
+- **[Amazon Best Sellers Scraper](https://apify.com/aurelix/amazon-best-sellers)**: Amazon Best Sellers and New Releases top 100 for any category on 10 marketplaces: rank, ASIN, price, rating, review count and rank change. Try: "Show me the Amazon.com Best Sellers top 100 in Kitchen with price, rating and review count." Server URL: `https://mcp.apify.com/?tools=aurelix/amazon-best-sellers`. [Details](https://aurelix-dko.pages.dev/tools/amazon-best-sellers/)
+- **[Threads Scraper](https://apify.com/aurelix/threads-scraper)**: Public Threads posts from keyword and #hashtag searches, profiles and post links, with likes, replies, reposts and media links. Try: "Get the top Threads posts for #productivity and tell me which ones got the most replies." Server URL: `https://mcp.apify.com/?tools=aurelix/threads-scraper`. [Details](https://aurelix-dko.pages.dev/tools/threads-scraper/)
+- **[Decision Maker Finder](https://apify.com/aurelix/decision-maker-finder)**: Founders, CEOs, VPs and department heads from a company's own team pages, with title, seniority, function and only the work email or phone the company published. Try: "Who leads sales and marketing at these five company websites?" Server URL: `https://mcp.apify.com/?tools=aurelix/decision-maker-finder`. [Details](https://aurelix-dko.pages.dev/tools/decision-maker-finder/)
+- **[Competitor Google Ads Scraper](https://apify.com/aurelix/google-ads-transparency)**: The Google Search, YouTube and Shopping ads any advertiser or website runs, from Google's public Ads Transparency Center: format, countries, platforms and days shown. Try: "Which Google ads does example.com run in Canada, and which has run the longest?" Server URL: `https://mcp.apify.com/?tools=aurelix/google-ads-transparency`. [Details](https://aurelix-dko.pages.dev/tools/google-ads-transparency/)
+
 ## All Aurelix tools
 
 Server URL:

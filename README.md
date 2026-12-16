@@ -97,7 +97,7 @@ Fewer tools keep the assistant's tool list short. Use one of these URLs in any c
 |---|---|---|
 | [Career Page Jobs Scraper](https://apify.com/aurelix/hiring-signal-monitor) | Jobs and hiring | New, removed and reposted roles plus hiring velocity per company, from seven job-board systems including Workday. |
 | [Career Site Jobs Search](https://apify.com/aurelix/greenhouse-jobs-scraper) | Jobs and hiring | Search job titles across 7,500+ company career boards on Greenhouse, Lever and Ashby, with the real company name, location and salary. |
-| [Job Bank Canada Scraper API](https://apify.com/aurelix/job-bank-canada-scraper) | Jobs and hiring | Official Job Bank Canada postings by month: NOC and NAICS codes, wages, hours and location. |
+| [Job Bank Canada Scraper API](https://apify.com/aurelix/job-bank-canada-scraper) | Jobs and hiring | Official Job Bank Canada postings by month: NOC codes, NAICS industry, wages, hours and location. |
 | [LinkedIn Jobs Scraper](https://apify.com/aurelix/linkedin-jobs) | Jobs and hiring | Public LinkedIn job postings by keyword and country: title, company, location, seniority, job type, salary text, description. |
 | [Multiple Job Boards Scraper](https://apify.com/aurelix/multi-job-board-scraper) | Jobs and hiring | LinkedIn, about 50 company career sites, Remote OK and We Work Remotely jobs in one deduplicated list. |
 | [Naukri Jobs Scraper](https://apify.com/aurelix/naukri-jobs-scraper) | Jobs and hiring | Naukri.com jobs from all of India with salary in rupees, experience, skills and posted date, optional full description. |
